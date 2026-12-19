@@ -1,0 +1,17 @@
+{
+  "project": {
+    "name": "Smurr-myTeamms",
+    "description": "AI collaboration repository for ASCII Ronin / Samurr project",
+    "created": "2026-12-19",
+    "status": "initial_setup"
+  },
+  "team": {
+    "roles_defined": true,
+    "members": ["lelik", "Cursor", "Claude", "ChatGPT", "Gemini", "Hermes"]
+  },
+  "next_steps": [
+    "Clone original Samurr repository",
+    "Add PROJECT_CONTEXT.json with real code analysis",
+    "Distribute context to all AIs"
+  ]
+}
